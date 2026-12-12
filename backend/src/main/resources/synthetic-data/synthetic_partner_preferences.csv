@@ -1,0 +1,96 @@
+partner_id,does_not_accept,prefers,max_same_day_cases,note
+P-001,,Bakery;Frozen prepared,80,SYNTHETIC preferences for demo; confirm with the partner
+P-002,,Dry grocery;Frozen prepared,20,SYNTHETIC preferences for demo; confirm with the partner
+P-003,,Frozen prepared;Meat / protein,10,SYNTHETIC preferences for demo; confirm with the partner
+P-004,Bakery,Dry grocery;Meat / protein,60,SYNTHETIC preferences for demo; confirm with the partner
+P-005,,Bakery;Frozen prepared,20,SYNTHETIC preferences for demo; confirm with the partner
+P-006,,Dairy;Meat / protein,20,SYNTHETIC preferences for demo; confirm with the partner
+P-007,,Dairy;Produce,60,SYNTHETIC preferences for demo; confirm with the partner
+P-008,,Dairy;Deli / prepared,80,SYNTHETIC preferences for demo; confirm with the partner
+P-009,,Dairy;Frozen prepared,80,SYNTHETIC preferences for demo; confirm with the partner
+P-010,,Meat / protein;Produce,80,SYNTHETIC preferences for demo; confirm with the partner
+P-011,,Dairy;Frozen prepared,80,SYNTHETIC preferences for demo; confirm with the partner
+P-012,,Bakery;Deli / prepared,10,SYNTHETIC preferences for demo; confirm with the partner
+P-013,,Frozen prepared;Meat / protein,80,SYNTHETIC preferences for demo; confirm with the partner
+P-014,,Bakery;Dry grocery,10,SYNTHETIC preferences for demo; confirm with the partner
+P-015,Bakery,Dry grocery;Produce,10,SYNTHETIC preferences for demo; confirm with the partner
+P-016,Dairy,Deli / prepared;Produce,30,SYNTHETIC preferences for demo; confirm with the partner
+P-017,,Dry grocery;Frozen prepared,20,SYNTHETIC preferences for demo; confirm with the partner
+P-018,,Dry grocery;Meat / protein,40,SYNTHETIC preferences for demo; confirm with the partner
+P-019,,Dairy;Produce,20,SYNTHETIC preferences for demo; confirm with the partner
+P-020,,Dairy;Meat / protein,80,SYNTHETIC preferences for demo; confirm with the partner
+P-021,,Dry grocery;Meat / protein,20,SYNTHETIC preferences for demo; confirm with the partner
+P-022,,Frozen prepared;Meat / protein,60,SYNTHETIC preferences for demo; confirm with the partner
+P-023,,Dairy;Deli / prepared,40,SYNTHETIC preferences for demo; confirm with the partner
+P-024,Bakery,Deli / prepared;Frozen prepared,60,SYNTHETIC preferences for demo; confirm with the partner
+P-025,,Bakery;Deli / prepared,80,SYNTHETIC preferences for demo; confirm with the partner
+P-026,,Dairy;Dry grocery,80,SYNTHETIC preferences for demo; confirm with the partner
+P-027,,Bakery;Dairy,20,SYNTHETIC preferences for demo; confirm with the partner
+P-028,,Deli / prepared;Dry grocery,60,SYNTHETIC preferences for demo; confirm with the partner
+P-029,,Frozen prepared;Produce,80,SYNTHETIC preferences for demo; confirm with the partner
+P-030,,Dry grocery;Meat / protein,80,SYNTHETIC preferences for demo; confirm with the partner
+P-031,Bakery,Deli / prepared;Dry grocery,10,SYNTHETIC preferences for demo; confirm with the partner
+P-032,,Meat / protein;Produce,60,SYNTHETIC preferences for demo; confirm with the partner
+P-033,,Dry grocery;Produce,20,SYNTHETIC preferences for demo; confirm with the partner
+P-034,,Deli / prepared;Dry grocery,40,SYNTHETIC preferences for demo; confirm with the partner
+P-035,,Dairy;Dry grocery,20,SYNTHETIC preferences for demo; confirm with the partner
+P-036,,Bakery;Produce,60,SYNTHETIC preferences for demo; confirm with the partner
+P-037,,Frozen prepared;Meat / protein,80,SYNTHETIC preferences for demo; confirm with the partner
+P-038,,Frozen prepared;Produce,30,SYNTHETIC preferences for demo; confirm with the partner
+P-039,,Deli / prepared;Produce,30,SYNTHETIC preferences for demo; confirm with the partner
+P-040,,Dry grocery;Meat / protein,10,SYNTHETIC preferences for demo; confirm with the partner
+P-041,,Bakery;Dairy,60,SYNTHETIC preferences for demo; confirm with the partner
+P-042,,Meat / protein;Produce,30,SYNTHETIC preferences for demo; confirm with the partner
+P-043,Dairy,Bakery;Frozen prepared,10,SYNTHETIC preferences for demo; confirm with the partner
+P-044,,Dairy;Frozen prepared,20,SYNTHETIC preferences for demo; confirm with the partner
+P-045,Dairy,Frozen prepared;Meat / protein,20,SYNTHETIC preferences for demo; confirm with the partner
+P-046,Produce,Bakery;Meat / protein,60,SYNTHETIC preferences for demo; confirm with the partner
+P-047,,Bakery;Produce,60,SYNTHETIC preferences for demo; confirm with the partner
+P-048,Bakery,Dairy;Produce,30,SYNTHETIC preferences for demo; confirm with the partner
+P-049,,Bakery;Dairy,20,SYNTHETIC preferences for demo; confirm with the partner
+P-050,,Meat / protein;Produce,40,SYNTHETIC preferences for demo; confirm with the partner
+P-051,,Bakery;Dairy,30,SYNTHETIC preferences for demo; confirm with the partner
+P-052,,Bakery;Meat / protein,60,SYNTHETIC preferences for demo; confirm with the partner
+P-053,Deli / prepared;Meat / protein;Unsorted,Dairy;Produce,20,SYNTHETIC preferences for demo; confirm with the partner
+P-054,Deli / prepared;Meat / protein;Unsorted,Bakery;Dairy,20,SYNTHETIC preferences for demo; confirm with the partner
+P-055,Deli / prepared;Meat / protein;Unsorted,Bakery;Produce,10,SYNTHETIC preferences for demo; confirm with the partner
+P-056,Deli / prepared;Meat / protein;Unsorted,Bakery;Produce,80,SYNTHETIC preferences for demo; confirm with the partner
+P-057,Dairy;Deli / prepared;Meat / protein;Unsorted,Bakery;Frozen prepared,80,SYNTHETIC preferences for demo; confirm with the partner
+P-058,Deli / prepared;Meat / protein;Unsorted,Bakery;Dairy,30,SYNTHETIC preferences for demo; confirm with the partner
+P-059,Deli / prepared;Meat / protein;Unsorted,Dairy;Dry grocery,40,SYNTHETIC preferences for demo; confirm with the partner
+P-060,Deli / prepared;Meat / protein;Unsorted,Bakery;Produce,40,SYNTHETIC preferences for demo; confirm with the partner
+P-061,Deli / prepared;Meat / protein;Unsorted,Bakery;Frozen prepared,80,SYNTHETIC preferences for demo; confirm with the partner
+P-062,Bakery;Deli / prepared;Meat / protein;Unsorted,Frozen prepared;Produce,20,SYNTHETIC preferences for demo; confirm with the partner
+P-063,Deli / prepared;Meat / protein;Unsorted,Bakery;Frozen prepared,30,SYNTHETIC preferences for demo; confirm with the partner
+P-064,Deli / prepared;Meat / protein;Unsorted,Bakery;Produce,20,SYNTHETIC preferences for demo; confirm with the partner
+P-065,Deli / prepared;Meat / protein;Unsorted,Frozen prepared;Produce,60,SYNTHETIC preferences for demo; confirm with the partner
+P-066,Deli / prepared;Meat / protein;Unsorted,Bakery;Frozen prepared,60,SYNTHETIC preferences for demo; confirm with the partner
+P-067,Deli / prepared;Meat / protein;Unsorted,Dairy;Frozen prepared,10,SYNTHETIC preferences for demo; confirm with the partner
+P-068,Bakery;Deli / prepared;Meat / protein;Unsorted,Frozen prepared;Produce,40,SYNTHETIC preferences for demo; confirm with the partner
+P-069,Dairy;Deli / prepared;Meat / protein;Unsorted,Frozen prepared;Produce,30,SYNTHETIC preferences for demo; confirm with the partner
+P-070,Deli / prepared;Meat / protein;Produce;Unsorted,Bakery;Dairy,80,SYNTHETIC preferences for demo; confirm with the partner
+P-071,Deli / prepared;Meat / protein;Unsorted,Dairy;Dry grocery,40,SYNTHETIC preferences for demo; confirm with the partner
+P-072,Deli / prepared;Meat / protein;Unsorted,Bakery;Dry grocery,30,SYNTHETIC preferences for demo; confirm with the partner
+P-073,Beverages;Unsorted,Meat / protein;Produce,40,SYNTHETIC preferences for demo; confirm with the partner
+P-074,Bakery;Beverages;Unsorted,Dry grocery;Frozen prepared,60,SYNTHETIC preferences for demo; confirm with the partner
+P-075,Beverages;Unsorted,Deli / prepared;Produce,10,SYNTHETIC preferences for demo; confirm with the partner
+P-076,Beverages;Unsorted,Dry grocery;Frozen prepared,30,SYNTHETIC preferences for demo; confirm with the partner
+P-077,Beverages;Unsorted,Bakery;Dairy,60,SYNTHETIC preferences for demo; confirm with the partner
+P-078,Non-food / mixed goods,Bakery;Dry grocery,10,SYNTHETIC preferences for demo; confirm with the partner
+P-079,Non-food / mixed goods;Produce,Dairy;Deli / prepared,30,SYNTHETIC preferences for demo; confirm with the partner
+P-080,Non-food / mixed goods,Bakery;Deli / prepared,80,SYNTHETIC preferences for demo; confirm with the partner
+P-081,Non-food / mixed goods,Dry grocery;Produce,20,SYNTHETIC preferences for demo; confirm with the partner
+P-082,Non-food / mixed goods,Bakery;Dry grocery,80,SYNTHETIC preferences for demo; confirm with the partner
+P-083,Non-food / mixed goods,Bakery;Meat / protein,10,SYNTHETIC preferences for demo; confirm with the partner
+P-084,Non-food / mixed goods,Dairy;Deli / prepared,10,SYNTHETIC preferences for demo; confirm with the partner
+P-085,Non-food / mixed goods,Bakery;Frozen prepared,40,SYNTHETIC preferences for demo; confirm with the partner
+P-086,Non-food / mixed goods,Dry grocery;Frozen prepared,60,SYNTHETIC preferences for demo; confirm with the partner
+P-087,Non-food / mixed goods,Frozen prepared;Produce,80,SYNTHETIC preferences for demo; confirm with the partner
+P-088,Non-food / mixed goods,Bakery;Produce,40,SYNTHETIC preferences for demo; confirm with the partner
+P-089,Unsorted,Dry grocery;Frozen prepared,40,SYNTHETIC preferences for demo; confirm with the partner
+P-090,Bakery;Unsorted,Frozen prepared;Produce,30,SYNTHETIC preferences for demo; confirm with the partner
+P-091,Dairy;Unsorted,Bakery;Frozen prepared,20,SYNTHETIC preferences for demo; confirm with the partner
+P-092,Unsorted,Dry grocery;Frozen prepared,10,SYNTHETIC preferences for demo; confirm with the partner
+P-093,Unsorted,Bakery;Meat / protein,80,SYNTHETIC preferences for demo; confirm with the partner
+P-094,Unsorted,Dry grocery;Meat / protein,60,SYNTHETIC preferences for demo; confirm with the partner
+P-095,Unsorted,Deli / prepared;Frozen prepared,80,SYNTHETIC preferences for demo; confirm with the partner

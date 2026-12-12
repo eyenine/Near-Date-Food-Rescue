@@ -1,0 +1,14 @@
+truck_run_id,date,departure_time,vehicle,refrigerated,capacity_pallets,planned_load_pallets,spare_pallets,stops,note
+SYN-1211-A,2026-12-11,07:00,Box truck 26ft,yes,22,9.0,13.0,P-038 P-050 P-014 P-071 P-015,SYNTHETIC route built around real p3_orders deliveries; capacity/load invented
+SYN-1211-B,2026-12-11,08:30,Reefer 24ft,yes,14,11.0,3.0,P-025 P-088 P-086 P-085 P-033,SYNTHETIC route built around real p3_orders deliveries; capacity/load invented
+SYN-1214-A,2026-12-14,07:00,Box truck 26ft,no,14,10.5,3.5,P-030 P-025 P-049 P-026 P-014 P-027,SYNTHETIC route built around real p3_orders deliveries; capacity/load invented
+SYN-1214-B,2026-12-14,08:30,Reefer 24ft,yes,18,10.5,7.5,P-038 P-023 P-088 P-029 P-005 P-055,SYNTHETIC route built around real p3_orders deliveries; capacity/load invented
+SYN-1214-C,2026-12-14,10:00,Reefer 26ft,yes,14,13,1,P-016 P-035 P-013 P-041 P-086 P-078,SYNTHETIC route built around real p3_orders deliveries; capacity/load invented
+SYN-1215-A,2026-12-15,07:00,Box truck 26ft,no,18,11.5,6.5,P-025 P-010 P-026 P-005 P-015,SYNTHETIC route built around real p3_orders deliveries; capacity/load invented
+SYN-1215-B,2026-12-15,08:30,Reefer 24ft,yes,12,9.0,3.0,P-035 P-013 P-041 P-027,SYNTHETIC route built around real p3_orders deliveries; capacity/load invented
+SYN-1216-A,2026-12-16,07:00,Box truck 26ft,no,14,7.5,6.5,P-049 P-013 P-026 P-055,SYNTHETIC route built around real p3_orders deliveries; capacity/load invented
+SYN-1217-A,2026-12-17,07:00,Box truck 26ft,yes,14,11.0,3.0,P-049 P-026 P-027 P-085 P-033,SYNTHETIC route built around real p3_orders deliveries; capacity/load invented
+SYN-1218-A,2026-12-18,07:00,Box truck 26ft,yes,22,4.5,17.5,P-035 P-055,SYNTHETIC route built around real p3_orders deliveries; capacity/load invented
+SYN-1221-A,2026-12-21,07:00,Box truck 26ft,no,14,6.5,7.5,P-038 P-025 P-005,SYNTHETIC route built around real p3_orders deliveries; capacity/load invented
+SYN-1222-A,2026-12-22,07:00,Box truck 26ft,no,12,3,9,P-086,SYNTHETIC route built around real p3_orders deliveries; capacity/load invented
+SYN-1223-A,2026-12-23,07:00,Box truck 26ft,no,12,2,10,P-020,SYNTHETIC route built around real p3_orders deliveries; capacity/load invented

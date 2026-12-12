@@ -1,0 +1,9 @@
+# build output
+backend/target/
+frontend/node_modules/
+frontend/dist/
+# local staff workflow state (offers, audit trail, staff transport inputs)
+backend/state/
+# secrets (never commit API keys)
+.env
+*.local
