@@ -22,7 +22,13 @@ async function handle(res) {
   const text = await res.text()
   let body = null
   try { body = text ? JSON.parse(text) : null } catch { body = text }
-  if (!res.ok) throw new Error((body && body.error) || `Request failed (${res.status})`)
+  if (!res.ok) {
+    const specific = body && typeof body === 'object' && body.error && body.error !== 'Bad Request' && body.error !== 'Internal Server Error' ? body.error : null
+    if (specific) throw new Error(specific)
+    if (res.status >= 500 && !(body && body.status)) throw new Error(`Cannot reach the Nourish backend (HTTP ${res.status}). Make sure the backend window is running on port 8080, then refresh.`)
+    if (res.status === 400) throw new Error('The request had an invalid setting (check the analysis date and rescue window in the sidebar).')
+    throw new Error(`Request failed (HTTP ${res.status}${body && body.error ? ': ' + body.error : ''})`)
+  }
   return body
 }
 

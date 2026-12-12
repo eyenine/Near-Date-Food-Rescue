@@ -25,7 +25,7 @@ export default function Overview({ settings, meta, go }) {
     && (!f.transport || l.transportClass === f.transport) && (!f.partner || l.partnerId === f.partner)), [plan.data, ids, f])
   const unmatched = useMemo(() => (plan.data?.unmatched || []).filter(u => ids.has(u.palletId)), [plan.data, ids])
 
-  if (pallets.loading || plan.loading) return <Loading what="dashboard" />
+  if ((pallets.loading && !pallets.data) || (plan.loading && !plan.data)) return <Loading what="dashboard" />
   if (pallets.error || plan.error) return <ErrorBox error={pallets.error || plan.error} />
 
   const label = (a) => tierLabel(a.tier)

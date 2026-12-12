@@ -36,7 +36,7 @@ export default function TransportPlanner({ settings, meta }) {
   }
   const remove = async (id) => { await api.del('/transport/' + id); tr.reload() }
 
-  if (tr.loading) return <Loading what="transport data" />
+  if (tr.loading && !tr.data) return <Loading what="transport data" />
   if (tr.error) return <ErrorBox error={tr.error} />
   const d = tr.data
   const m = plan.data?.metrics

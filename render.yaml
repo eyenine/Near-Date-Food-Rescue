@@ -1,0 +1,13 @@
+# Render Blueprint: deploys the Nourish AI Spring Boot backend as a Docker web service.
+# Dashboard: New -> Blueprint -> pick this repository -> Apply.
+services:
+  - type: web
+    name: nourish-backend
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    plan: free
+    region: oregon
+    healthCheckPath: /api/meta
+    autoDeploy: true

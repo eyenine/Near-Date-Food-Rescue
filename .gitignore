@@ -7,3 +7,7 @@ backend/state/
 # secrets (never commit API keys)
 .env
 *.local
+
+# Vercel CLI link folder
+frontend/.vercel/
+.vercel/

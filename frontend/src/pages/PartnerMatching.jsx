@@ -32,7 +32,7 @@ export default function PartnerMatching({ settings, go, focusPallet, setFocusPal
   const [showExcluded, setShowExcluded] = useState(false)
   useEffect(() => { setMsg(null) }, [sel])
 
-  if (pallets.loading) return <Loading what="pallets" />
+  if (pallets.loading && !pallets.data) return <Loading what="pallets" />
   if (pallets.error) return <ErrorBox error={pallets.error} />
   const d = matches.data
   const usable = d ? d.matches.filter(m => m.status !== 'EXCLUDED') : []

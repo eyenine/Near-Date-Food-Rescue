@@ -23,7 +23,7 @@ export default function OfferCenter({ settings, go }) {
   useEffect(() => { if (sel) setEdit({ ...sel }) ; setAlts(null) }, [sel?.id, sel?.updatedAt])
   useEffect(() => { if (offers.data && !tpl) setTpl(offers.data.templates) }, [offers.data])
 
-  if (offers.loading) return <Loading what="offers" />
+  if (offers.loading && !offers.data) return <Loading what="offers" />
   if (offers.error) return <ErrorBox error={offers.error} />
 
   const save = async (patch) => {

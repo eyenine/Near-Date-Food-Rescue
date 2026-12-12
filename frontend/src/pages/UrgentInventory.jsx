@@ -16,7 +16,7 @@ export default function UrgentInventory({ settings, meta, go }) {
       && (!f.sorted || (f.sorted === 'yes' ? !!p.sortedOn : !p.sortedOn))
       && (!f.q || (p.palletId + ' ' + p.itemDescription + ' ' + p.location).toLowerCase().includes(f.q.toLowerCase()))
   }), [pallets.data, f])
-  if (pallets.loading) return <Loading what="pallets" />
+  if (pallets.loading && !pallets.data) return <Loading what="pallets" />
   if (pallets.error) return <ErrorBox error={pallets.error} />
 
   return (

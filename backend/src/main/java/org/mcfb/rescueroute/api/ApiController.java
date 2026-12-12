@@ -244,7 +244,7 @@ public class ApiController {
     }
 
     @GetMapping("/assistant")
-    public Map<String, Object> assistant(Q q, @RequestParam String question) {
+    public Map<String, Object> assistant(Q q, @RequestParam(required = false, defaultValue = "") String question) {
         LocalDate d = date(q);
         return RuleAssistant.answer(question, svc.analyses(d, cfg(q)), plan(q), svc.offers().list(),
                 pid -> svc.matches(pid, d, cfg(q), window(q), weights(q), Set.of(), syn(q)));
